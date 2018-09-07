@@ -5,7 +5,9 @@
 * Generación de base de datos de Lugares Turísticos a partir de **Pandas**
 * Sitio web de búsqueda de Lugares Turísticos basado en la ubicación del usuario o búsqueda por filtros
 * Despliegue de información del lugar Turístico seleccionado y ubicación en el mapa
-![](https://drive.google.com/file/d/1PKB4FotJbyWPiDenAfq661AtOvPaubeT/view?usp=sharing)
+![](https://github.com/Obtencion-Limpieza-Datos/trabajo-final-pedrojsalinas/blob/master/data.png)
+
+[Img Data](https://github.com/Obtencion-Limpieza-Datos/trabajo-final-pedrojsalinas/blob/master/data.png)
 
 
 
